@@ -3,7 +3,7 @@
 //   / /_/ / /   / / / /   __/ // / / /_/ / /_ <  //
 //  / ____/ /___/ /_/ /   / __// /_/ / __/___/ /  //
 // /_/    \____/\____/   /____/\____/____/____/   //
-// Auteurs : Timothée Van Hove, Aubry Mangold
+// Auteurs : Timothée Van Hove
 
 
 // A vous de remplir les méthodes, vous pouvez ajouter des attributs ou méthodes pour vous aider
